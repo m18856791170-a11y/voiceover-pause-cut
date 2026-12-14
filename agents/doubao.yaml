@@ -1,0 +1,7 @@
+interface:
+  display_name: "口播停顿精剪"
+  short_description: "自动剪掉口播视频/音频里的长停顿与空白，保持连贯自然"
+  default_prompt: "使用 $voiceover-pause-cut 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
